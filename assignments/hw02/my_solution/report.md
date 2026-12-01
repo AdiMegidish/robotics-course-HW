@@ -1,4 +1,4 @@
-# HW02: configuration space, PRM and A*
+# HW02: configuration space, PRM and A* - Adi Megidish
 
 ## What we implemented
 
